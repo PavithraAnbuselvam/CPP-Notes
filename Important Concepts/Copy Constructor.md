@@ -210,13 +210,9 @@ num2: 14
     
 **output**
 
-numA: 7
-
-numB: 7
-
-numA: 20
-
-numB: 20
+num1: 7
+copy constructor called: 14
+num2: 14
 
 > here default copy constructor is used and output looks like everything fine but not.
 
