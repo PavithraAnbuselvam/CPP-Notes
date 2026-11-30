@@ -211,7 +211,9 @@ num2: 14
 **output**
 
 num1: 7
+
 copy constructor called: 14
+
 num2: 14
 
 > here default copy constructor is used and output looks like everything fine but not.
